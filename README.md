@@ -64,5 +64,132 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AI Checker Humanizer is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://aicheckerhumanizer.com/
+AI Checker Humanizer provides AI text detection and rewriting services in English, Spanish, Portuguese, and French. The platform identifies sentences that appear AI‑generated and offers selective rewriting to restore a human tone, while also offering full‑text verdicts in multiple languages. Based in Portland, Oregon, the service targets educators, writers, and businesses seeking to ensure content authenticity and avoid AI‑detector false positives.
+
+**Areas:** Company · AI · Text Detection · Rewriting · Multilingual
+
+## AI Checker Humanizer on APIs.io
+
+Everything profiled for AI Checker Humanizer is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aicheckerhumanizer/](https://apis.io/providers/aicheckerhumanizer/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [AI Checker Humanizer Balance API](https://apis.io/apis/aicheckerhumanizer/aicheckerhumanizer-balance-api/) — The Balance API from AI Checker Humanizer, for balance.
+- [AI Checker Humanizer Detect API](https://apis.io/apis/aicheckerhumanizer/aicheckerhumanizer-detect-api/) — The Detect API from AI Checker Humanizer, for detect.
+- [AI Checker Humanizer Humanize API](https://apis.io/apis/aicheckerhumanizer/aicheckerhumanizer-humanize-api/) — The Humanize API from AI Checker Humanizer, for humanize.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [AI Checker Humanizer Agentic Access](https://apis.io/agentic-access/aicheckerhumanizer/aicheckerhumanizer-agentic-access/)
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [Detection](https://apis.io/schemas/aicheckerhumanizer/aicheckerhumanizer-detection/)
+- [HumanizeKeyLookup](https://apis.io/schemas/aicheckerhumanizer/aicheckerhumanizer-humanize-key-lookup/)
+- [HumanizeTask](https://apis.io/schemas/aicheckerhumanizer/aicheckerhumanizer-humanize-task/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Aicheckerhumanizer Context](https://apis.io/jsonld/aicheckerhumanizer/aicheckerhumanizer-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AI Checker Humanizer API Rules](https://apis.io/rules/aicheckerhumanizer/aicheckerhumanizer-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AI Checker Humanizer Authentication](https://apis.io/security/aicheckerhumanizer/aicheckerhumanizer-authentication/)
+- [AI Checker Humanizer Domain Security](https://apis.io/security/aicheckerhumanizer/aicheckerhumanizer-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [AI Checker Humanizer Plans Pricing](https://apis.io/plans/aicheckerhumanizer/aicheckerhumanizer-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://aicheckerhumanizer.com/)
+- [Documentation](https://aicheckerhumanizer.com/docs/api)
+- [Pricing](https://aicheckerhumanizer.com/pricing)
+- [Support](https://aicheckerhumanizer.com/contact)
+- [Blog](https://aicheckerhumanizer.com/blog)
+- [Terms of service](https://aicheckerhumanizer.com/terms)
+- [Privacy policy](https://aicheckerhumanizer.com/privacy)
+- [GitHub](https://github.com/aicheckerhumanizer)
+
+## API Evangelist rating
+
+**Kin Score 48.9** — developing · rubric 0.30.0 · scored 2026-12-06
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 60.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 35.0 |
+| Access clarity | 48.5 |
+
+**Agent readiness 61.3** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aicheckerhumanizer/](https://apis.io/providers/aicheckerhumanizer/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AI Checker Humanizer: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/aicheckerhumanizer/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
